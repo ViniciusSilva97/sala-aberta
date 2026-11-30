@@ -5,3 +5,5 @@ Implementado: Configure prazos independentes de chat e documentos em horas. Ao e
 Próximo incremento: Persistir salas, autenticar anfitrião e convidado e aplicar a política no acesso e na limpeza de mensagens e anexos. Depois, sinalização WebRTC e teste entre celular e computador.
 
 O protótipo anterior e o escritório contábil possuem ciclos de desenvolvimento distintos.
+
+O módulo Meeting controla o convite individual e o encerramento de cada sala em memória. Cada consulta valida a credencial atual. Próximo incremento: persistência e entrada web autenticada.
